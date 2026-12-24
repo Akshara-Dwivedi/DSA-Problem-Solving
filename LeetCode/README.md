@@ -10,6 +10,7 @@ This folder contains my solutions to LeetCode problems, implemented in Java, alo
 | 1961 | Check If String Is a Prefix of Array | Easy | Array, String | [View Solution](1961-Check-If-String-Is-a-Prefix-of-Array/) | 
 | 2104 | Sum of Subarray Ranges | Medium | Array, Stack, Monotonic Stack | [View Solution](2104-Sum-of-Subarray-Ranges/) |
 | 3545 | Minimum Deletions for At Most K Distinct Characters | Easy | Hash Table, String, Greedy, Sorting | [View Solution](3545-Minimum-Deletions-for-At-Most-K-Distinct-Characters/) |
+| 319 | Bulb Switcher | Medium | Math, Brainteaser | [View Solution](319-Bulb-Switcher/) |
 
 ## 🎯 Goal
 
