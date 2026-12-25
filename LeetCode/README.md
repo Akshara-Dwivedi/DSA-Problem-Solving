@@ -11,6 +11,7 @@ This folder contains my solutions to LeetCode problems, implemented in Java, alo
 | 2104 | Sum of Subarray Ranges | Medium | Array, Stack, Monotonic Stack | [View Solution](2104-Sum-of-Subarray-Ranges/) |
 | 3545 | Minimum Deletions for At Most K Distinct Characters | Easy | Hash Table, String, Greedy, Sorting | [View Solution](3545-Minimum-Deletions-for-At-Most-K-Distinct-Characters/) |
 | 319 | Bulb Switcher | Medium | Math, Brainteaser | [View Solution](319-Bulb-Switcher/) |
+| 977 | Squares of a Sorted Array | Easy | Array, Two Pointers, Sorting | [View Solution](977-Squares-of-a-Sorted-Array/) |
 
 ## 🎯 Goal
 
