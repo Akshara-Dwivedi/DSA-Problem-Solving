@@ -12,6 +12,7 @@ This folder contains my solutions to LeetCode problems, implemented in Java, alo
 | 3545 | Minimum Deletions for At Most K Distinct Characters | Easy | Hash Table, String, Greedy, Sorting | [View Solution](3545-Minimum-Deletions-for-At-Most-K-Distinct-Characters/) |
 | 319 | Bulb Switcher | Medium | Math, Brainteaser | [View Solution](319-Bulb-Switcher/) |
 | 977 | Squares of a Sorted Array | Easy | Array, Two Pointers, Sorting | [View Solution](977-Squares-of-a-Sorted-Array/) |
+| 3842 | Toggle Light Bulbs | Easy | Array, Simulation | [View Solution](3842-Toggle-Light-Bulbs/) |
 
 ## 🎯 Goal
 
