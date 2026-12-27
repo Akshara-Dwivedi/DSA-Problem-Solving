@@ -13,6 +13,7 @@ This folder contains my solutions to LeetCode problems, implemented in Java, alo
 | 319 | Bulb Switcher | Medium | Math, Brainteaser | [View Solution](319-Bulb-Switcher/) |
 | 977 | Squares of a Sorted Array | Easy | Array, Two Pointers, Sorting | [View Solution](977-Squares-of-a-Sorted-Array/) |
 | 3842 | Toggle Light Bulbs | Easy | Array, Simulation | [View Solution](3842-Toggle-Light-Bulbs/) |
+| 15 | 3Sum | Medium | Array, Two Pointers, Sorting | [View Solution](15-3Sum/) |
 
 ## 🎯 Goal
 
