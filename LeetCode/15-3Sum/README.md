@@ -3,17 +3,16 @@
 **Difficulty:** Medium  
 **Topics:** Array, Two Pointers, Sorting  
 **Platform:** LeetCode  
-**Problem Link:** [15. 3Sum](https://leetcode.com/problems/3sum/)
+**Problem Link:** [https://leetcode.com/problems/3sum/](https://leetcode.com/problems/3sum/)
 
-## Problem Overview
+## Problem Statement
 
-Given an integer array `nums`, find all unique triplets `[nums[i], nums[j], nums[k]]` such that:
+Given an integer array `nums`, return all the triplets `[nums[i], nums[j], nums[k]]` such that:
 
-- The indices `i`, `j`, and `k` are distinct.
-- The sum of the three elements is equal to `0`.
-- The result must not contain duplicate triplets.
+- `i != j`, `i != k`, and `j != k`.
+- `nums[i] + nums[j] + nums[k] == 0`.
 
-Return all valid triplets.
+The solution set must not contain duplicate triplets.
 
 ## Approach: Sorting + Two Pointers
 
@@ -26,12 +25,12 @@ Return all valid triplets.
    - `right = nums.length - 1`
 6. Calculate the sum of the three elements.
    - If the sum is `0`, add the triplet to the result.
-   - If the sum is less than `0`, increment `left` to increase the sum.
-   - If the sum is greater than `0`, decrement `right` to decrease the sum.
+   - If the sum is less than `0`, increment `left`.
+   - If the sum is greater than `0`, decrement `right`.
 7. After finding a valid triplet, skip duplicate values at both pointers.
 8. Continue until all possible unique triplets have been considered.
 
-The `long` data type is used for calculating the sum to avoid potential integer overflow.
+The `long` data type is used to calculate the sum and avoid potential integer overflow.
 
 ## Java Solution
 
@@ -40,12 +39,12 @@ See [Solution.java](Solution.java).
 ## Complexity Analysis
 
 - **Time Complexity:** O(n²) — Sorting takes O(n log n), followed by O(n²) for the two-pointer traversal.
-- **Space Complexity:** O(1) auxiliary space, excluding the output list and the internal sorting implementation.
+- **Space Complexity:** O(1) auxiliary space, excluding the output list and internal sorting implementation.
 
 ## Key Takeaways
 
 - Sorting makes the Two Pointers approach possible.
-- Two Pointers help reduce the time complexity from O(n³) to O(n²).
+- Two Pointers reduce the time complexity from O(n³) to O(n²).
 - Skipping duplicate elements ensures unique triplets.
 - Early termination when the fixed element becomes positive improves efficiency.
 - Using `long` helps prevent integer overflow during sum calculation.
@@ -53,4 +52,5 @@ See [Solution.java](Solution.java).
 ---
 
 **Language:** Java  
+
 **Author:** Akshara Dwivedi
