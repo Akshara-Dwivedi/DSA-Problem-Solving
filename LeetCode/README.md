@@ -15,6 +15,7 @@ This folder contains my solutions to LeetCode problems, implemented in Java, alo
 | 3842 | Toggle Light Bulbs | Easy | Array, Simulation | [View Solution](3842-Toggle-Light-Bulbs/) |
 | 15 | 3Sum | Medium | Array, Two Pointers, Sorting | [View Solution](15-3Sum/) |
 | 3964 | Minimum Lights to Illuminate a Road | Medium | Array, Greedy, Difference Array, Prefix Sum | [View Solution](3964-Minimum-Lights-to-Illuminate-a-Road/) |
+| 16 | 3Sum Closest | Medium | Array, Two Pointers, Sorting | [View Solution](16-3Sum-Closest/) |
 
 ## 🎯 Goal
 
