@@ -16,7 +16,7 @@ This folder contains my solutions to LeetCode problems, implemented in Java, alo
 | 15 | 3Sum | Medium | Array, Two Pointers, Sorting | [View Solution](15-3Sum/) |
 | 3964 | Minimum Lights to Illuminate a Road | Medium | Array, Greedy, Difference Array, Prefix Sum | [View Solution](3964-Minimum-Lights-to-Illuminate-a-Road/) |
 | 16 | 3Sum Closest | Medium | Array, Two Pointers, Sorting | [View Solution](16-3Sum-Closest/) |
-| 2053 | Kth Distinct String in an Array | Easy | Array, Hash Table, String, Counting | [View Solution](https://github.com/Akshara-Dwivedi/DSA-Problem-Solving/tree/main/LeetCode/2053-Kth-Distinct-String-in-an-Array/) |
+| 2053 | Kth Distinct String in an Array | Easy | Array, Hash Table, String, Counting | [View Solution](https://github.com/Akshara-Dwivedi/DSA-Problem-Solving/tree/main/LeetCode/2053-Kth-Distinct-String-in-an-Array) |
 
 ## 🎯 Goal
 
