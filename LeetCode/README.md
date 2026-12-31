@@ -17,6 +17,8 @@ This folder contains my solutions to LeetCode problems, implemented in Java, alo
 | 3964 | Minimum Lights to Illuminate a Road | Medium | Array, Greedy, Difference Array, Prefix Sum | [View Solution](3964-Minimum-Lights-to-Illuminate-a-Road/) |
 | 16 | 3Sum Closest | Medium | Array, Two Pointers, Sorting | [View Solution](16-3Sum-Closest/) |
 | 2053 | Kth Distinct String in an Array | Easy | Array, Hash Table, String, Counting | [View Solution](2053-Kth-Distinct-String-in-an-Array/) |
+| 1791 | Find Center of Star Graph | Easy | Graph, Array | [View Solution](1791-Find-Center-of-Star-Graph/) |
+
 ## 🎯 Goal
 
 To improve problem-solving skills, strengthen DSA concepts, and practise optimized solutions consistently.
