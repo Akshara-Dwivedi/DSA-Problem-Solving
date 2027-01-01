@@ -18,6 +18,7 @@ This folder contains my solutions to LeetCode problems, implemented in Java, alo
 | 16 | 3Sum Closest | Medium | Array, Two Pointers, Sorting | [View Solution](16-3Sum-Closest/) |
 | 2053 | Kth Distinct String in an Array | Easy | Array, Hash Table, String, Counting | [View Solution](2053-Kth-Distinct-String-in-an-Array/) |
 | 1791 | Find Center of Star Graph | Easy | Graph, Array | [View Solution](1791-Find-Center-of-Star-Graph/) |
+| 278 | First Bad Version | Easy | Binary Search, Interactive | [View Solution](278-First-Bad-Version/) |
 
 ## 🎯 Goal
 
